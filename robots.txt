@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://pflinza.ru/sitemap.xml
